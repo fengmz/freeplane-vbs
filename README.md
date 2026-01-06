@@ -2,6 +2,8 @@
 
 This script is designed to launch the Freeplane application with the specified Java environment.
 
+> **Note**: This project was generated with the assistance of AI.
+
 ## Overview
 
 The `freeplane.vbs` script automates the process of setting up the Java environment and launching Freeplane, a mind mapping application.

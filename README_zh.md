@@ -2,6 +2,8 @@
 
 本脚本用于使用指定的 Java 环境启动 Freeplane 应用程序。
 
+> **说明**：本项目是在 AI 辅助下生成的。
+
 ## 概述
 
 `freeplane.vbs` 脚本自动执行设置 Java 环境和启动 Freeplane（一款思维导图应用程序）的过程。
