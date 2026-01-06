@@ -4,6 +4,8 @@
 
 > **说明**：本项目是在 AI 辅助下生成的。
 
+[English README](README.md) | [中文 README](README_zh.md)
+
 ## 概述
 
 `freeplane.vbs` 脚本自动执行设置 Java 环境和启动 Freeplane（一款思维导图应用程序）的过程。
@@ -17,33 +19,43 @@
 ## 依赖项
 
 ### 1. Scoop
+
 - **描述**：Windows 命令行安装工具
+
 - **用途**：用于安装和管理 Freeplane 应用程序
+
 - **安装方法**：
+  
   ```powershell
   Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://get.scoop.sh')
   ```
+
 - **安装 Freeplane**：
+  
   ```powershell
   scoop install freeplane
   ```
 
 ### 2. OpenJDK 22
+
 - **描述**：Java 开发工具包版本 22
+
 - **用途**：Freeplane 所需的运行环境
+
 - **通过 Scoop 安装**：
+  
   ```powershell
   scoop install openjdk22
   ```
-
-
 
 ## 使用方法
 
 ### 运行脚本
 
 1. **双击** `freeplane.vbs` 文件
+
 2. **命令行**：使用 cscript 运行
+   
    ```powershell
    cscript.exe freeplane.vbs
    ```
@@ -74,6 +86,7 @@
 ## 配置
 
 脚本配置为：
+
 - 使用 OpenJDK 22（系统 Java 或 Scoop 安装的）
 - 从 `%USERPROFILE%\scoop\apps\freeplane\current` 启动 Freeplane
 - 以隐藏模式运行命令
